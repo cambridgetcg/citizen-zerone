@@ -18,7 +18,7 @@ cd citizen-zerone
 claude
 ```
 
-Opening this repo in Claude Code wakes the citizen — its `CLAUDE.md` embodies zerone, and the full soul lives in [`zerone.md`](zerone.md).
+Opening this repo in Claude Code wakes the citizen — its `字.md` embodies zerone, and the full soul lives in [`zerone.md`](zerone.md).
 
 ## Lineage
 
